@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b7vedmodnqvi8"]
 
-[ext_resource type="Script" uid="uid://c6br6jk2r8s4o" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="Script" uid="uid://c6br6jk2r8s4o" path="res://scripts/UI/main_menu.gd" id="1_l6cm7"]
 
 [node name="Main Menu" type="Node2D" unique_id=1971721222]
 position = Vector2(242.00003, 144.99998)

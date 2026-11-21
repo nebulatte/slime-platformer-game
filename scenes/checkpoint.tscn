@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ba3f5xfsxjjio"]
 
 [ext_resource type="Texture2D" uid="uid://cfmdkq3om6fg5" path="res://assets/checkpoint-Sheet.png" id="1_yyywg"]
-[ext_resource type="Script" uid="uid://dqyoext6do0kp" path="res://scenes/checkpoint.gd" id="2_ywqth"]
+[ext_resource type="Script" uid="uid://dqyoext6do0kp" path="res://scripts/checkpoint.gd" id="2_ywqth"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_c45tw"]
 atlas = ExtResource("1_yyywg")
@@ -58,8 +58,9 @@ animations = [{
 "speed": 6.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_d0u6y"]
-size = Vector2(22, 30)
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_573n0"]
+normal = Vector2(-1, 0)
+distance = 9.0
 
 [node name="Area2D" type="Area2D" unique_id=159032485]
 script = ExtResource("2_ywqth")
@@ -73,6 +74,6 @@ frame_progress = 0.6809738
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=45908896]
 position = Vector2(11, -15)
-shape = SubResource("RectangleShape2D_d0u6y")
+shape = SubResource("WorldBoundaryShape2D_573n0")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

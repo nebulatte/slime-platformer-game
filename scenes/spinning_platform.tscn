@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cc6cu267klbxh"]
+
+[ext_resource type="Script" uid="uid://cnwe7jrk8exx4" path="res://scripts/spinning_platform.gd" id="1_inj2c"]
+[ext_resource type="Texture2D" uid="uid://de0rvesf5o8cv" path="res://assets/spinning_platform-Sheet.png" id="1_wksan"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(47, 6)
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1851183696]
+gravity_scale = 0.0
+inertia = 1.0
+script = ExtResource("1_inj2c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1578650519]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=88720659]
+texture = ExtResource("1_wksan")
