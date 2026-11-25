@@ -1,5 +1,5 @@
-extends State
 class_name HurtState
+extends State
 
 @export var hurt_duration := 0.5
 var time_left := 0.0
@@ -20,4 +20,4 @@ func Physics_Update(delta: float) -> void:
 
 	time_left -= delta
 	if time_left <= 0.0:
-		Transitioned.emit(self, "groundstate" if player.is_on_floor() else "airstate")
+		Transitioned.emit(self, "GroundState" if player.is_on_floor() else "AirState")

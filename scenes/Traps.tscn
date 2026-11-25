@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://471536bpksg"]
-
-[ext_resource type="Script" uid="uid://betl0dbr41vcb" path="res://scripts/Components/TrapComponent.gd" id="1_7w7sd"]
-
-[node name="TileMapLayer" type="TileMapLayer" unique_id=1916389548]
-script = ExtResource("1_7w7sd")

@@ -1,5 +1,5 @@
-extends CharacterBody2D
 class_name Player
+extends CharacterBody2D
 
 @onready var health: HealthComponent = $HealthComponent
 @onready var state_machine: StateMachine = $StateMachine
@@ -59,3 +59,5 @@ func _on_damaged(amount: int):
 
 func _on_died():
 	pass
+	
+	
