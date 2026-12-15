@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://y0gcofgsq65d"]
+
+[ext_resource type="Script" uid="uid://bdi0vcxl02kh5" path="res://scripts/hud.gd" id="1_0mwgc"]
+
+[node name="Hud" type="CanvasLayer" unique_id=1235557460]
+script = ExtResource("1_0mwgc")
+
+[node name="HealthLabel" type="Label" parent="." unique_id=406711478]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Health:"
+uppercase = true
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1207359945]
+offset_left = 201.0
+offset_right = 259.0
+offset_bottom = 23.0
+text = "Coins: "
+uppercase = true

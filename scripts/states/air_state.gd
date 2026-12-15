@@ -1,22 +1,21 @@
 class_name AirState
 extends State
 
-func Enter() -> void:
-	player.coyote_timer.stop()
+func enter() -> void:
 	if player.sprite.animation != "jump_charge":
 		player.sprite.play("fall")
-	print("entered air state")
+	#print("entered air state")
 
 # visual updates frame by frame
-func Update(_delta: float) -> void:
+func update(_delta: float) -> void:
 	var sprite: AnimatedSprite2D = player.sprite
 	if sprite.animation == "jump_charge" and not sprite.is_playing():
 		sprite.play("fall")
 
 # physics updates frame by frame
-func Physics_Update(delta: float) -> void:
+func physics_update(delta: float) -> void:
 	if player.is_on_floor():
-		Transitioned.emit(self, "GroundState")
+		transitioned.emit(self, "GroundState")
 		return
 	
 	player._apply_gravity(delta)

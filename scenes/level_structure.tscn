@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://xvboowqfqcp1"]
+
+[ext_resource type="PackedScene" uid="uid://ben6uije02srh" path="res://scenes/ui/pause_menu.tscn" id="2_mx8sn"]
+[ext_resource type="PackedScene" uid="uid://y0gcofgsq65d" path="res://scenes/ui/hud.tscn" id="3_ppgk2"]
+
+[node name="LevelStructure" type="Node" unique_id=1234866676]
+
+[node name="PauseMenu" parent="." unique_id=311655623 instance=ExtResource("2_mx8sn")]
+process_mode = 3
+
+[node name="Hud" parent="." unique_id=1235557460 instance=ExtResource("3_ppgk2")]

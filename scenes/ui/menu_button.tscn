@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://d0gpj0t6ag14q"]
+
+[node name="MenuButton" type="MenuButton" unique_id=1376181886]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Resume" type="Button" parent="." unique_id=1295061958]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 317.0
+offset_top = 60.0
+offset_right = 747.0
+offset_bottom = 174.0
+text = "Resume"
+
+[node name="Settings" type="Button" parent="." unique_id=1861797670]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 317.0
+offset_top = 212.0
+offset_right = 747.0
+offset_bottom = 326.0
+text = "Settings"
+
+[node name="BackToMainMenu" type="Button" parent="." unique_id=1058966913]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 317.0
+offset_top = 364.0
+offset_right = 747.0
+offset_bottom = 478.0
+text = "Back to Main Menu"

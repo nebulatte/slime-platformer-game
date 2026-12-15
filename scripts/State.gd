@@ -2,21 +2,22 @@
 class_name State
 extends Node
 
-signal Transitioned(state: State, new_state_name: String)
+@warning_ignore("unused_signal")
+signal transitioned(state: State, new_state_name: String)
 
 var player: Player
 
 func _ready() -> void:
 	pass
 	
-func Enter() -> void:
+func enter() -> void:
 	pass
 	
-func Exit() -> void:
+func exit() -> void:
 	pass
 
-func Update(_delta: float) -> void:
+func update(_delta: float) -> void:
 	pass
 
-func Physics_Update(_delta: float) -> void:
+func physics_update(_delta: float) -> void:
 	pass

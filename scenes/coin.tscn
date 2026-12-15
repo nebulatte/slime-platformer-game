@@ -1,17 +1,7 @@
 [gd_scene format=3 uid="uid://dxfyceb0suj3y"]
 
 [ext_resource type="Texture2D" uid="uid://bvkc85a5qbn2f" path="res://assets/coin2-Sheet.png" id="1_d5gmh"]
-
-[sub_resource type="GDScript" id="GDScript_fc0e3"]
-script/source = "extends Area2D
-
-
-
-
-func _on_body_entered(body: Node2D) -> void:
-	print(\"+1 coin!\")
-	queue_free()
-"
+[ext_resource type="Script" uid="uid://vootpy7fdhtp" path="res://scripts/coin.gd" id="1_i64fm"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0t63x"]
 atlas = ExtResource("1_d5gmh")
@@ -53,15 +43,16 @@ animations = [{
 radius = 7.0
 
 [node name="Coin" type="Area2D" unique_id=1266279709]
-script = SubResource("GDScript_fc0e3")
+script = ExtResource("1_i64fm")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1158916332]
 position = Vector2(0, -8)
 sprite_frames = SubResource("SpriteFrames_g4v7s")
 autoplay = "default"
-frame_progress = 0.6950965
+frame_progress = 0.89209884
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=979742253]
+visible = false
 position = Vector2(0, -8)
 shape = SubResource("CircleShape2D_yf5fn")
 

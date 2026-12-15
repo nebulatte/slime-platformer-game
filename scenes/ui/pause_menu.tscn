@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://ben6uije02srh"]
+
+[ext_resource type="Script" uid="uid://0j0relgv6yug" path="res://scripts/ui/pause_menu.gd" id="1_6tw0m"]
+
+[sub_resource type="Gradient" id="Gradient_6tw0m"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_8uki6"]
+gradient = SubResource("Gradient_6tw0m")
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=311655623]
+script = ExtResource("1_6tw0m")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2074579365]
+modulate = Color(1, 1, 1, 0.47058824)
+position = Vector2(576, 324)
+scale = Vector2(18, 10.125)
+texture = SubResource("GradientTexture2D_8uki6")
+
+[node name="Quit" type="Button" parent="." unique_id=304097726]
+offset_left = 359.0
+offset_top = 94.0
+offset_right = 767.0
+offset_bottom = 210.0
+theme_override_font_sizes/font_size = 28
+text = "Back to Main Menu"
+
+[node name="Restart" type="Button" parent="." unique_id=1729961103]
+offset_left = 359.0
+offset_top = 249.0
+offset_right = 767.0
+offset_bottom = 365.0
+theme_override_font_sizes/font_size = 28
+text = "Restart
+"
+
+[node name="Resume" type="Button" parent="." unique_id=1865246093]
+offset_left = 359.0
+offset_top = 403.0
+offset_right = 767.0
+offset_bottom = 519.0
+theme_override_font_sizes/font_size = 28
+text = "Resume
+"
+
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="Resume" to="." method="_on_resume_pressed"]
