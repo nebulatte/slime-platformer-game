@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dsb0qcrhfi1p2"
-path="res://.godot/imported/weathered-stonetiles-dark-Sheet.png-dd6dfaa95bca8e6697ec3a581212d49c.ctex"
+uid="uid://cwnakjwq4o1hv"
+path="res://.godot/imported/spikes-short-Sheet.png-0da1e1ed45caa20e898cff4f87e06f70.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/weathered-stonetiles-dark-Sheet.png"
-dest_files=["res://.godot/imported/weathered-stonetiles-dark-Sheet.png-dd6dfaa95bca8e6697ec3a581212d49c.ctex"]
+source_file="res://assets/spikes-short-Sheet.png"
+dest_files=["res://.godot/imported/spikes-short-Sheet.png-0da1e1ed45caa20e898cff4f87e06f70.ctex"]
 
 [params]
 

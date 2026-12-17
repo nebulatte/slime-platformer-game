@@ -170,7 +170,6 @@ wait_time = 0.1
 one_shot = true
 
 [node name="DeathTimer" type="Timer" parent="." unique_id=1296318515]
-wait_time = 2.0
 one_shot = true
 
 [node name="StateMachine" type="Node" parent="." unique_id=1403796916 node_paths=PackedStringArray("initial_state")]

@@ -1,8 +1,8 @@
-class_name Levels
+class_name LevelManager
 extends Node
 
-var levels: Array[String] = []
-var current_level: String
+var levels: Array[PackedScene] = []
+var current_level: PackedScene
 var current_index: int = 0
 
 func _ready() -> void:
@@ -15,11 +15,11 @@ func _add_levels():
 	for child in children:
 		if child is Level:
 			levels.append(child)
-			child.cleared.connect(_on_level_clear())
+			child.cleared.connect(load_next_level)
 
-func _on_level_clear():
+func load_next_level():
 	if current_index < levels.size() - 1:
-		get_tree().change_scene_to_file(levels[current_index + 1])
+		get_tree().change_scene_to_packed(levels[current_index+1])
 	else:
 		print("Max level reached!")
 

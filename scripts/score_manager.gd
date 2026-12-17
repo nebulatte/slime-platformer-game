@@ -13,6 +13,7 @@ func _ready() -> void:
 func start_level(total: int):
 	playing_level = true
 	max_score =  total
+	score_changed.emit(score, total)
 
 func left_level():
 	playing_level = false

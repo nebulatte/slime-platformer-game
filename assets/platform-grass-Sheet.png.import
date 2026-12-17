@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cll63qbdwwc6y"
-path="res://.godot/imported/weathered-stonetiles-Sheet.png-31ce87abb3dadd4730aebe6ecad88a27.ctex"
+uid="uid://k3j1ddwigebr"
+path="res://.godot/imported/platform-grass-Sheet.png-d7f33b4c8eaa88046c61a47ec3eea568.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/weathered-stonetiles-Sheet.png"
-dest_files=["res://.godot/imported/weathered-stonetiles-Sheet.png-31ce87abb3dadd4730aebe6ecad88a27.ctex"]
+source_file="res://assets/platform-grass-Sheet.png"
+dest_files=["res://.godot/imported/platform-grass-Sheet.png-d7f33b4c8eaa88046c61a47ec3eea568.ctex"]
 
 [params]
 

@@ -14,6 +14,7 @@ const MAX_JUMPS = 2
 const PUSH_FORCE = 300
 
 var jumps_remaining: int = MAX_JUMPS
+var can_move: bool = true
 
 func _ready() -> void:
 	coyote_timer.timeout.connect(_on_coyote_timeout)
@@ -22,6 +23,9 @@ func _ready() -> void:
 	health.died.connect(_on_death)
 	death_timer.timeout.connect(_on_death_timer_timeout)
 	Global.get_player(self)
+	can_move = true
+	if not GameState.has_checkpoint:
+		GameState.set_initial_position(global_position)
 	if GameState.has_checkpoint:
 		global_position = GameState.checkpoint_position
 
@@ -31,6 +35,8 @@ func _apply_gravity(delta: float):
 		velocity += get_gravity() * delta
 
 func _apply_horizontal_input() -> float:
+	if not can_move:
+		return 0
 	sprite.speed_scale = 1
 	var speed = Input.get_axis("left", "right") * SPEED
 	if Input.is_action_pressed("walk") and is_on_floor():
@@ -44,6 +50,8 @@ func move():
 	_push_objects()
 
 func _jump() -> void:
+	if not can_move:
+		return
 	velocity.y = JUMP_VELOCITY      # launches immediately
 	coyote_timer.stop()
 	sprite.play("jump_charge")      # visual only
@@ -69,11 +77,10 @@ func _on_death():
 	get_node("Camera2D").position_smoothing_speed = 0
 	ScoreManager.reset_score()
 	GameState.clear_checkpoint()
-	Global.death_screen()
 	death_timer.start()
 
 func _on_death_timer_timeout() -> void:
-	get_tree().reload_current_scene()
+	Global.death_screen()
 
 func _print_current_health(current_health: int, max_health: int) -> void:
 	print("health: ", current_health, " / ", max_health)

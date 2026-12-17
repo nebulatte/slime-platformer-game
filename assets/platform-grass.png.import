@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cn65l7ptc0ryo"
-path="res://.godot/imported/bluestone-tile.png-d24d6ac3295e3959d85f57e6a9d96854.ctex"
+uid="uid://ciyfeu00a8pay"
+path="res://.godot/imported/platform-grass.png-83811f0f1166537221d29d8c5770b538.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/bluestone-tile.png"
-dest_files=["res://.godot/imported/bluestone-tile.png-d24d6ac3295e3959d85f57e6a9d96854.ctex"]
+source_file="res://assets/platform-grass.png"
+dest_files=["res://.godot/imported/platform-grass.png-83811f0f1166537221d29d8c5770b538.ctex"]
 
 [params]
 

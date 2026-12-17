@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xwiemh0e5b0g"
-path="res://.godot/imported/stonetiles-Sheet.png-cd0dadd0ca8e88a3ab1bf862150cfaf6.ctex"
+uid="uid://b31ygx4ly744l"
+path="res://.godot/imported/normal_wood_button-Sheet.png-54a68e637a44ed83c0a01703f397153a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/stonetiles-Sheet.png"
-dest_files=["res://.godot/imported/stonetiles-Sheet.png-cd0dadd0ca8e88a3ab1bf862150cfaf6.ctex"]
+source_file="res://assets/normal_wood_button-Sheet.png"
+dest_files=["res://.godot/imported/normal_wood_button-Sheet.png-54a68e637a44ed83c0a01703f397153a.ctex"]
 
 [params]
 

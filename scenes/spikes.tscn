@@ -4,18 +4,17 @@
 [ext_resource type="Script" uid="uid://dmaskks6efjxb" path="res://scripts/spikes.gd" id="1_xbcdo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
-size = Vector2(32, 41)
+size = Vector2(28, 30)
 
 [node name="Area2D" type="Area2D" unique_id=190186630]
 script = ExtResource("1_xbcdo")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1682898670]
-position = Vector2(16, -9)
+position = Vector2(16, -16)
 texture = ExtResource("1_5pg7g")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1020117458]
-visible = false
-position = Vector2(16, -20.5)
+position = Vector2(16, -15)
 shape = SubResource("RectangleShape2D_g4v7s")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

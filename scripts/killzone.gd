@@ -12,4 +12,4 @@ func _on_body_entered(body: Node2D) -> void:
 		timer.start()
 
 func _on_timer_timeout() -> void:
-	player.global_position = GameState.checkpoint_position
+	player.global_position = GameState.respawn_position
