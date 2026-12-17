@@ -7,9 +7,9 @@ script = ExtResource("1_j0ehl")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=711095998]
 offset_left = 395.0
-offset_top = 206.0
+offset_top = 154.0
 offset_right = 711.0
-offset_bottom = 308.0
+offset_bottom = 256.0
 theme_override_font_sizes/normal_font_size = 64
 text = "You died!"
 horizontal_alignment = 1

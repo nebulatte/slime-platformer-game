@@ -27,7 +27,7 @@ func _ready() -> void:
 	if not GameState.has_checkpoint:
 		GameState.set_initial_position(global_position)
 	if GameState.has_checkpoint:
-		global_position = GameState.checkpoint_position
+		global_position = GameState.respawn_position
 
 func _apply_gravity(delta: float):
 	# gravity applies in every state

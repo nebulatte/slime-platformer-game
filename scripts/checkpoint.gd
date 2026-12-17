@@ -4,7 +4,7 @@ extends Area2D
 
 func _ready() -> void:
 	body_entered.connect(_on_body_entered)
-	if GameState.has_checkpoint and GameState.checkpoint_position.is_equal_approx(global_position):
+	if GameState.has_checkpoint and GameState.respawn_position.is_equal_approx(global_position):
 		sprite.play("green")
 	else:
 		sprite.play("red")

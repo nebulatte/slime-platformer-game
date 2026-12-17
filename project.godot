@@ -24,6 +24,7 @@ Global="*uid://cj0nj77xjx3pb"
 Hud="*uid://y0gcofgsq65d"
 DeathScreen="*uid://do61ccx5i4lta"
 WinScreen="*uid://d0i6q5m4hi8b4"
+LevelManager="*uid://c205j2w7kvu74"
 
 [display]
 
